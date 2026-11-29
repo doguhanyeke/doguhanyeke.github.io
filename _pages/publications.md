@@ -82,6 +82,22 @@ h2, h3, h4 {
 <div class="publication-year">2026</div>
 
 <div class="publication-title">
+A SoK for SoCs: Reading the TI Leaves on AI for Cyber Threat Intelligence Generation and Sharing
+</div>
+
+<div class="publication-authors">
+Saastha Vasan, Hadjer Benkraouda, Jizhou Chen, Leyan Pan, <strong>Doguhan Yeke</strong>, Shinan Liu, Noah Spahn, Stefano Ortolani, David Evans, Christopher Kruegel, and Giovanni Vigna
+</div>
+
+<div class="publication-conference">
+arXiv preprint, 2026
+</div>
+
+<div class="publication-links">
+<a href="https://arxiv.org/abs/2609.01174">[Paper]</a>
+</div>
+
+<div class="publication-title">
 RoboAbstention: Benchmarking Abstention in Embodied Robotic Agents
 </div>
 
