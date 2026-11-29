@@ -118,6 +118,14 @@ arXiv preprint, 2026
 <div class="publication-year">2026</div>
 
 <div class="publication-title">
+Multi-Vector Red-teaming and Whitebox Attribution in Agentic Pipelines
+</div>
+
+<div class="publication-conference">
+NeurIPS AIWILD, 2026 (accepted)
+</div>
+
+<div class="publication-title">
 MIRAGE: Detecting Fake Emergency Electronic Brake Light Attacks in V2X Networks via Event-Gated Behavioral Analysis
 </div>
 
