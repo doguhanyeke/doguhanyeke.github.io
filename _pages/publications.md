@@ -137,8 +137,16 @@ arXiv preprint, 2026
 Multi-Vector Red-teaming and Whitebox Attribution in Agentic Pipelines
 </div>
 
+<div class="publication-authors">
+Thomas Paniagua, Sriram Venkatapathy, Pradeep Yadlapalli, Myeongseob Ko, <strong>Doguhan Yeke</strong>, Rikhiya Ghosh, Alexandre Day, Sudeep Reddy Panyam, Himanshu Kumar, and Pranab Mohanty
+</div>
+
 <div class="publication-conference">
-NeurIPS AIWILD, 2026 (accepted)
+NeurIPS Workshop on Agents in the Wild: Safety, Security, and Beyond (AIWILD), 2026
+</div>
+
+<div class="publication-links">
+<a href="https://openreview.net/forum?id=xYRm79Z4D9">[Paper]</a>
 </div>
 
 <div class="publication-title">
